@@ -1,0 +1,99 @@
+* {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
+html {
+  background-color: aqua;
+}
+
+html, body {
+  height: 80vh;
+  padding: 1rem;
+  box-sizing: border-box;
+}
+
+body {
+  display: grid;
+  grid-template-areas:
+    "header"
+    "main"
+    "footer";
+  grid-template-rows: auto 1fr auto;
+}
+
+main {
+  display: grid;
+  grid-template-areas:
+    "portfolio map";
+  grid-template-columns: 1fr 1fr;
+}
+
+header {
+  grid-area: header;
+}
+
+main {
+  grid-area: main;
+}
+
+.portfolio {
+  grid-area: portfolio;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+
+#map {
+  grid-area: map;
+  height: 80vh;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-rows: repeat(3, minmax(0, 1fr));
+  align-items: center;
+  justify-items: center;
+}
+
+#legend {
+  z-index: 9999;
+  background-color: white;
+  padding: 10px;
+  grid-column: 1;
+  grid-row: 3;
+  position: relative;
+}
+
+#footer {
+  grid-area: footer;
+  padding: 5px;
+  background-color: #4677a0;
+  color: #fff;
+  text-align: center;
+}
+
+.marker-negative, .marker-notNegative {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+}
+
+.marker-negative{
+  background-color: #ff0000;
+}
+
+.marker-notNegative {
+    background-color: green;
+}
+
+#negative:checked + label {
+  color: red;
+}
+
+#notNegative:checked + label {
+  color: green;
+}
