@@ -32,6 +32,6 @@ TimeSlider | https://github.com/albertkun/palestinerecognition
    Group Name  |     Tool/Plugin  |         Comments        |**Optional** Implementation example
 ---------------|------------------|-------------------------|-----------------------------------
 *Example group*|*What tool/plugin*|*Our comments about this*|Example                            |
-Triplet|   |   |    |
-Happy|   |   |    |
+Triplet| mapbox-gl-legend  | will be helpful for filtering events  |  filtering by year, action type, etc.  |
+Happy| minimap  | nice way for user to see both detail & larger picture  |  main map zooms in on 2-3 neighboring zipcode areas, minimap contains entire county  |
 Tuna|   |   |    |
